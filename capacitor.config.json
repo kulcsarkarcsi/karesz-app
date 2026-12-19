@@ -1,0 +1,12 @@
+{
+  "appId": "hu.eletpuzzle.app",
+  "appName": "Karesz new life tracker",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "url": "https://kulcsarkarcsi.github.io/karesz-app/",
+    "cleartext": false
+  }
+}
